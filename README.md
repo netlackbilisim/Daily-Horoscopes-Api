@@ -1,4 +1,4 @@
-markdown# 🌟 Daily Horoscopes API
+🌟 Daily Horoscopes API
 
 A simple and fast REST API that provides **daily horoscope readings for all 12 zodiac signs (in Turkish)**.  
 Perfect for apps, websites, bots, and automation tools. Easy to integrate and reliable for daily usage.
